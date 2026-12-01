@@ -118,6 +118,16 @@ const translations = {
         "stories.role3": "Asistente de Marketing",
         "stories.quote3": "\"Encontrar ofertas que realmente fueran para 'sin experiencia' fue un alivio. PathBridge entiende lo que los recién graduados necesitamos.\"",
 
+        // About the team
+        "team.eyebrow": "Sobre nosotros",
+        "team.title": "El equipo detrás de PathBridge",
+        "team.body": "Somos cinco estudiantes de Ingeniería de Software de la UPC. Nos preguntamos por qué hay personas con ganas reales de trabajar que no consiguen empleo, mientras las empresas no encuentran candidatos preparados. De esa pregunta nació PathBridge.",
+        "team.fact1": "5 integrantes, un mismo objetivo",
+        "team.fact2": "Ingeniería de Software · UPC",
+        "team.fact3": "Misión: convertir la búsqueda de empleo en un camino claro y medible",
+        "team.video.caption": "Conoce al equipo",
+        "team.video.play": "Reproducir video: conoce al equipo de PathBridge",
+
         // Footer
         "footer.about": "About Us",
         "footer.contact": "Contact",
@@ -328,6 +338,16 @@ const translations = {
         "stories.role3": "Marketing Assistant",
         "stories.quote3": "\"Finding job postings that were truly for 'no experience' was a relief. PathBridge understands what recent grads need.\"",
 
+        // About the team
+        "team.eyebrow": "About us",
+        "team.title": "The team behind PathBridge",
+        "team.body": "We are five Software Engineering students at UPC. We kept asking why people who genuinely want to work can't land a job, while companies can't find prepared candidates. PathBridge was born from that question.",
+        "team.fact1": "5 members, one shared goal",
+        "team.fact2": "Software Engineering · UPC",
+        "team.fact3": "Mission: turn the job search into a clear, measurable path",
+        "team.video.caption": "Meet the team",
+        "team.video.play": "Play video: meet the PathBridge team",
+
         // Footer
         "footer.about": "About Us",
         "footer.contact": "Contact",
@@ -466,6 +486,13 @@ function applyLanguage(lang) {
         const key = el.getAttribute("data-i18n-placeholder");
         if (dict[key] !== undefined) {
             el.setAttribute("placeholder", dict[key]);
+        }
+    });
+
+    document.querySelectorAll("[data-i18n-aria-label]").forEach((el) => {
+        const key = el.getAttribute("data-i18n-aria-label");
+        if (dict[key] !== undefined) {
+            el.setAttribute("aria-label", dict[key]);
         }
     });
 
